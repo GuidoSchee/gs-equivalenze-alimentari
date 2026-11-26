@@ -1,7 +1,11 @@
-EQUIVALENZE ALIMENTARI - PWA
+EQUIVALENZE ALIMENTARI - PWA 3.0
 
-Pubblicazione su GitHub Pages: estrai lo ZIP, carica i file nella radice di un repository pubblico, Settings > Pages > Deploy from a branch > main > / (root) > Save. Apri l'indirizzo HTTPS pubblicato in Safari. Condividi > Aggiungi alla schermata Home > Apri come app web (se presente). Per l'offline attendi che la prima apertura online sia completata; verifica riaprendo l'app senza rete.
+AGGIORNAMENTO DEL SITO ESISTENTE
+Sostituire index.html e sw.js nella radice di main e caricare Archivio_alimenti.xlsx nello stesso commit. LEGGIMI.txt è facoltativo. Gli altri file PWA sono invariati. Per una nuova installazione caricare tutti i file dello ZIP.
 
-L'archivio originale è incorporato in index.html. Importa Archivio_alimenti.xlsx dal pulsante interno: i dati vengono elaborati sul dispositivo e salvati nel browser se disponibile. Non pubblicare l'archivio personalizzato nel repository. L'archivio di Safari e quello dell'app installata possono essere separati: se necessario importa il file direttamente dall'app installata.
+ARCHIVIO UFFICIALE
+Mantenere il nome Archivio_alimenti.xlsx, foglio Alimenti, intestazioni A-E invariate. Inserire valori numerici, non formule. Sostituire il file su GitHub e attendere la pubblicazione Pages. L'app verifica il file all'apertura, al ritorno in primo piano e quando torna la connessione. Non è previsto un caricamento da parte del cliente.
+Il vecchio archivio importato manualmente non viene utilizzato. Offline si usa solo l'ultimo archivio ufficiale convalidato, se il browser lo conserva; al primo avvio è necessaria la rete. Se il file è errato, l'app conserva l'ultimo archivio valido e avvisa; al primo avvio senza archivio valido il calcolo non è disponibile. La convalida è strutturale, non clinica.
 
-Per aggiornare il codice dell'app, sostituisci i file sul sito; incrementa la versione della cache in sw.js quando modifichi i file. Il servizio non è stato pubblicato né verificato su iPhone fisico.
+ACCESSI
+Solo il proprietario e i collaboratori autorizzati possono pubblicare modifiche. I collaboratori di un repository personale possono modificare anche il codice. Il sito e l'Excel sono pubblici: non inserire dati personali, informazioni sui pazienti o diete nominative.
