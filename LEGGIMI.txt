@@ -1,0 +1,7 @@
+EQUIVALENZE ALIMENTARI - PWA
+
+Pubblicazione su GitHub Pages: estrai lo ZIP, carica i file nella radice di un repository pubblico, Settings > Pages > Deploy from a branch > main > / (root) > Save. Apri l'indirizzo HTTPS pubblicato in Safari. Condividi > Aggiungi alla schermata Home > Apri come app web (se presente). Per l'offline attendi che la prima apertura online sia completata; verifica riaprendo l'app senza rete.
+
+L'archivio originale è incorporato in index.html. Importa Archivio_alimenti.xlsx dal pulsante interno: i dati vengono elaborati sul dispositivo e salvati nel browser se disponibile. Non pubblicare l'archivio personalizzato nel repository. L'archivio di Safari e quello dell'app installata possono essere separati: se necessario importa il file direttamente dall'app installata.
+
+Per aggiornare il codice dell'app, sostituisci i file sul sito; incrementa la versione della cache in sw.js quando modifichi i file. Il servizio non è stato pubblicato né verificato su iPhone fisico.
