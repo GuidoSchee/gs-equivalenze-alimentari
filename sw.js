@@ -1,5 +1,5 @@
 const PREFIX='equivalenze-pwa-';
-const CACHE=PREFIX+'v3';
+const CACHE=PREFIX+'v5';
 const ROOT=new URL('./',self.location.href).href;
 const INDEX=new URL('index.html',ROOT).href;
 const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(p=>new URL(p,ROOT).href);
